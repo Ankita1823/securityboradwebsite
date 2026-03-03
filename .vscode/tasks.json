@@ -1,0 +1,47 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "npm: install",
+      "type": "shell",
+      "command": "npm install",
+      "problemMatcher": [],
+      "group": "build",
+      "detail": "Install project dependencies"
+    },
+    {
+      "label": "pnpm: install",
+      "type": "shell",
+      "command": "pnpm install",
+      "problemMatcher": [],
+      "group": "build",
+      "detail": "Install project dependencies with pnpm"
+    },
+    {
+      "label": "next: dev",
+      "type": "npm",
+      "script": "dev",
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "detail": "Start the Next.js development server"
+    },
+    {
+      "label": "next: build",
+      "type": "npm",
+      "script": "build",
+      "problemMatcher": [],
+      "group": "build",
+      "detail": "Build the project for production"
+    },
+    {
+      "label": "next: lint",
+      "type": "npm",
+      "script": "lint",
+      "problemMatcher": [],
+      "detail": "Lint the project for errors"
+    }
+  ]
+}
