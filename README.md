@@ -13,9 +13,8 @@ A modern, platform-agnostic security dashboard built with Next.js 15, Shadcn UI,
 
 1. Install dependencies:
    ```bash
-   pnpm install
+   npm install
    ```
-   _Note: If you don't have pnpm installed, you can use `npm install`, but `pnpm` is recommended as a lockfile is already provided._
 
 ### Running the Development Server
 
